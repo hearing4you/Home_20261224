@@ -16,4 +16,4 @@ User-agent: PerplexityBot
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://www.hanamhearing.com/sitemap.xml
+Sitemap: https://www.hanamhearing.co.kr/sitemap.xml

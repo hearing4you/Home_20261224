@@ -11,87 +11,87 @@
 - 최종 수정: 2026-12-24
 
 ## 센터소개
-- [인사말](https://www.hanamhearing.com/about/greeting.html): 하남보청기 언어학습연구소는 보청기를 판매하는 데서 끝내지 않고, 말소리를 알아듣고 편하게 대화할 때까지 돕는 센터입니다.
-- [센터 둘러보기](https://www.hanamhearing.com/about/tour.html): 접수대, 대기실, 청력검사실, 상담·조절실이 한 층에 있습니다. 사진을 누르면 크게 볼 수 있습니다.
-- [오시는 길](https://www.hanamhearing.com/about/location.html): 경기도 하남시 신평로 76, 베라시떼 3층, 301호에 있습니다. 차로 오시면 건물 지하에 주차하세요.
+- [인사말](https://www.hanamhearing.co.kr/about/greeting.html): 하남보청기 언어학습연구소는 보청기를 판매하는 데서 끝내지 않고, 말소리를 알아듣고 편하게 대화할 때까지 돕는 센터입니다.
+- [센터 둘러보기](https://www.hanamhearing.co.kr/about/tour.html): 접수대, 대기실, 청력검사실, 상담·조절실이 한 층에 있습니다. 사진을 누르면 크게 볼 수 있습니다.
+- [오시는 길](https://www.hanamhearing.co.kr/about/location.html): 경기도 하남시 신평로 76, 베라시떼 3층, 301호에 있습니다. 차로 오시면 건물 지하에 주차하세요.
 
 ## 보청기
-- [보청기 종류](https://www.hanamhearing.com/hearing-aids/types.html): 보청기는 크게 오픈형(RIC), 귀걸이형(BTE), 귓속형(ITE), 고막형(CIC) 네 가지입니다. 브랜드를 고른 뒤 사진을 누르면 제품의 자세한 정보를 볼 수 있습니다.
-- [오픈형](https://www.hanamhearing.com/hearing-aids/ric.html): 오픈형 보청기(RIC)는 본체를 귀 뒤에 걸고, 소리를 내는 리시버를 가는 선으로 연결해 귓속에 넣는 형태입니다. 본체가 작고 귀가 덜 막혀 처음 착용하는 분이 많이 비교하는 형태입니다.
-- [귀걸이형](https://www.hanamhearing.com/hearing-aids/bte.html): 귀걸이형 보청기(BTE)는 모든 부품이 귀 뒤 본체에 들어 있고, 튜브와 귀꽂이로 소리를 전달하는 형태입니다. 출력이 큰 제품이 있어 심한 난청에도 쓸 수 있습니다.
-- [귓속형](https://www.hanamhearing.com/hearing-aids/ite.html): 귓속형 보청기(ITE·ITC)는 귀 모양을 본떠 만들고 귓바퀴 안쪽에 끼우는 형태입니다. 귀 뒤에 걸리는 부분이 없어 안경이나 마스크를 자주 쓰는 분이 편하게 느낄 수 있습니다.
-- [고막형](https://www.hanamhearing.com/hearing-aids/cic.html): 고막형 보청기(CIC·IIC)는 귓구멍 깊숙이 넣는 가장 작은 맞춤형 보청기입니다. 겉에서 잘 보이지 않지만, 귓구멍 크기와 난청 정도에 따라 쓸 수 없는 경우도 있습니다.
-- [브랜드](https://www.hanamhearing.com/hearing-aids/brands.html): 벨톤, 오티콘, 포낙, 시그니아, 스타키, 와이덱스 6개 브랜드를 알파벳 순서로, 같은 크기와 같은 항목으로 소개합니다.
-- [벨톤](https://www.hanamhearing.com/hearing-aids/beltone.html): 벨톤은 1940년 미국에서 시작한 보청기 브랜드로, 지금은 덴마크 GN 그룹에 속해 있습니다. 고출력 귀걸이형부터 작은 고막형까지 형태가 다양하고, 최근 제품은 블루투스 LE 오디오와 오라캐스트를 지원합니다.
-- [오티콘](https://www.hanamhearing.com/hearing-aids/oticon.html): 오티콘은 1904년 덴마크에서 시작한 보청기 브랜드로 디맨트 그룹에 속해 있습니다. 말소리만 남기기보다 주변 소리까지 함께 들려주는 방향으로 기술을 개발하며, 2026년 8월에 리빌을 발표했습니다.
-- [포낙](https://www.hanamhearing.com/hearing-aids/phonak.html): 포낙은 1947년 스위스에서 시작한 보청기 브랜드로 소노바 그룹에 속해 있습니다. 소음과 말소리를 분리하는 전용 AI 칩을 쓰는 스피어 제품군이 대표적이며, 2026년 8월에 EON을 발표했습니다.
-- [시그니아](https://www.hanamhearing.com/hearing-aids/signia.html): 시그니아는 지멘스 보청기의 전통을 이은 브랜드로 WS 오디올로지 그룹에 속해 있습니다. 여러 사람과 나누는 대화, 자기 목소리 처리, 이어폰을 닮은 디자인에 강점이 있고 2026년에 MaX 플랫폼을 발표했습니다.
-- [스타키](https://www.hanamhearing.com/hearing-aids/starkey.html): 스타키는 1967년 미국에서 시작한 보청기 회사입니다. 귀 모양에 맞춰 만드는 맞춤형 제품이 다양하고, 넘어짐 알림이나 활동량 기록 같은 건강 기능을 함께 넣는 것이 특징입니다. 2026년 10월에 오메가 AI+를 발표했습니다.
-- [와이덱스](https://www.hanamhearing.com/hearing-aids/widex.html): 와이덱스는 1956년 덴마크에서 시작한 보청기 브랜드로 WS 오디올로지 그룹에 속해 있습니다. 기계음이 덜한 자연스러운 소리를 강조하며, 2026년에는 필요할 때만 AI를 켜는 얼루어 AI를 발표했습니다.
-- [일루미네이트 RIE](https://www.hanamhearing.com/hearing-aids/models/beltone-illuminate-rie.html): 벨톤 일루미네이트 RIE는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 24시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [일루미네이트 충전 맞춤형](https://www.hanamhearing.com/hearing-aids/models/beltone-illuminate-custom.html): 벨톤 일루미네이트 충전 맞춤형은 고막형 보청기입니다. 전원 방식은 충전식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [일루미네이트 CIC](https://www.hanamhearing.com/hearing-aids/models/beltone-illuminate-cic.html): 벨톤 일루미네이트 CIC는 고막형 보청기입니다. 전원 방식은 건전지식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [엔비전 RIE](https://www.hanamhearing.com/hearing-aids/models/beltone-envision-rie.html): 벨톤 엔비전 RIE는 오픈형 보청기입니다. 충전식 최대 30시간, 건전지식도 있습니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [커멘스 RIE](https://www.hanamhearing.com/hearing-aids/models/beltone-commence-rie.html): 벨톤 커멘스 RIE는 오픈형 보청기입니다. 전원 방식은 충전식(miniRIE), 건전지식(RIE)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [커멘스 CIC](https://www.hanamhearing.com/hearing-aids/models/beltone-commence-cic.html): 벨톤 커멘스 CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [부스트 맥스 S](https://www.hanamhearing.com/hearing-aids/models/beltone-boost-max-s.html): 벨톤 부스트 맥스 S는 귀걸이형 보청기입니다. 충전식이며 사용 시간은 최대 28시간입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [세린 RIE](https://www.hanamhearing.com/hearing-aids/models/beltone-serene-rie.html): 벨톤 세린 RIE는 오픈형 보청기입니다. 충전식과 건전지식 가운데 고를 수 있습니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [세린 ITC](https://www.hanamhearing.com/hearing-aids/models/beltone-serene-itc.html): 벨톤 세린 ITC는 귓속형 보청기입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [리빌](https://www.hanamhearing.com/hearing-aids/models/oticon-reveal.html): 오티콘 리빌은 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [질](https://www.hanamhearing.com/hearing-aids/models/oticon-zeal.html): 오티콘 질은 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [인텐트](https://www.hanamhearing.com/hearing-aids/models/oticon-intent-ric.html): 오티콘 인텐트는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [인텐트 미니 BTE](https://www.hanamhearing.com/hearing-aids/models/oticon-intent-bte.html): 오티콘 인텐트 미니 BTE는 귀걸이형 보청기입니다. 전원 방식은 충전식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [오운 ITE](https://www.hanamhearing.com/hearing-aids/models/oticon-own-ite.html): 오티콘 오운 ITE는 귓속형 보청기입니다. 전원 방식은 건전지식(312호)입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [오운 CIC](https://www.hanamhearing.com/hearing-aids/models/oticon-own-cic.html): 오티콘 오운 CIC는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [오운 SI](https://www.hanamhearing.com/hearing-aids/models/oticon-own-si.html): 오티콘 오운 SI는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [플레이 SI](https://www.hanamhearing.com/hearing-aids/models/oticon-play-si.html): 오티콘 플레이 SI는 귀걸이형 보청기입니다. 전원 방식은 충전식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [오픈 S BTE](https://www.hanamhearing.com/hearing-aids/models/oticon-opn-s.html): 오티콘 오픈 S BTE는 귀걸이형 보청기입니다. 전원 방식은 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [오데오 EON 스피어](https://www.hanamhearing.com/hearing-aids/models/phonak-eon-sphere.html): 포낙 오데오 EON 스피어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 38시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [오데오 EON R](https://www.hanamhearing.com/hearing-aids/models/phonak-eon-r.html): 포낙 오데오 EON R은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 38시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [인피니오 울트라 스피어](https://www.hanamhearing.com/hearing-aids/models/phonak-infinio-sphere.html): 포낙 인피니오 울트라 스피어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 56시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [오데오 인피니오 R](https://www.hanamhearing.com/hearing-aids/models/phonak-infinio-r.html): 포낙 오데오 인피니오 R은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 31시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [오데오 루미티](https://www.hanamhearing.com/hearing-aids/models/phonak-audeo-lumity.html): 포낙 오데오 루미티는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [나이다 루미티](https://www.hanamhearing.com/hearing-aids/models/phonak-naida-lumity.html): 포낙 나이다 루미티는 귀걸이형 보청기입니다. 전원 방식은 충전식(PR)과 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [스카이 루미티](https://www.hanamhearing.com/hearing-aids/models/phonak-sky-lumity.html): 포낙 스카이 루미티는 귀걸이형 보청기입니다. 전원 방식은 충전식(PR)과 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
-- [버토 R 인피니오](https://www.hanamhearing.com/hearing-aids/models/phonak-virto-infinio.html): 포낙 버토 R 인피니오는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [버토 I 티타늄](https://www.hanamhearing.com/hearing-aids/models/phonak-virto-titanium.html): 포낙 버토 I 티타늄은 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [버토 I-10 NW O](https://www.hanamhearing.com/hearing-aids/models/phonak-virto-i10.html): 포낙 버토 I-10 NW O는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [버토 파라다이스](https://www.hanamhearing.com/hearing-aids/models/phonak-virto-paradise.html): 포낙 버토 파라다이스는 고막형 보청기입니다. 전원 방식은 건전지식(312호, 10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [퓨어 차지앤고 MaX](https://www.hanamhearing.com/hearing-aids/models/signia-pure-max.html): 시그니아 퓨어 차지앤고 MaX는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [퓨어 차지앤고 BCT IX](https://www.hanamhearing.com/hearing-aids/models/signia-pure-bct-ix.html): 시그니아 퓨어 차지앤고 BCT IX는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 36시간(스트리밍 5시간 포함)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [퓨어 차지앤고 IX](https://www.hanamhearing.com/hearing-aids/models/signia-pure-ix.html): 시그니아 퓨어 차지앤고 IX는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 39시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [퓨어 차지앤고 AX](https://www.hanamhearing.com/hearing-aids/models/signia-pure-ax.html): 시그니아 퓨어 차지앤고 AX는 오픈형 보청기입니다. 충전식이며 사용 시간은 약 24시간(T 모델 36시간)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [액티브 미니 IX](https://www.hanamhearing.com/hearing-aids/models/signia-active-mini-ix.html): 시그니아 액티브 미니 IX는 귓속형 보청기입니다. 충전식이며 사용 시간은 최대 21시간입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [인시오 차지앤고 CIC IX](https://www.hanamhearing.com/hearing-aids/models/signia-insio-cg-ix.html): 시그니아 인시오 차지앤고 CIC IX는 고막형 보청기입니다. 충전식이며 사용 시간은 최대 35시간입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [인시오 IX CIC](https://www.hanamhearing.com/hearing-aids/models/signia-insio-ix.html): 시그니아 인시오 IX CIC는 고막형 보청기입니다. 전원 방식은 건전지식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [실크 차지앤고 IX](https://www.hanamhearing.com/hearing-aids/models/signia-silk-ix.html): 시그니아 실크 차지앤고 IX는 고막형 보청기입니다. 전원 방식은 충전식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [오메가 AI+ RIC](https://www.hanamhearing.com/hearing-aids/models/starkey-omega-ric.html): 스타키 오메가 AI+ RIC는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [오메가 AI+ ITC](https://www.hanamhearing.com/hearing-aids/models/starkey-omega-itc.html): 스타키 오메가 AI+ ITC는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [오메가 AI+ CIC](https://www.hanamhearing.com/hearing-aids/models/starkey-omega-cic.html): 스타키 오메가 AI+ CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [엣지 AI](https://www.hanamhearing.com/hearing-aids/models/starkey-edge-ai.html): 스타키 엣지 AI는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 51시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [G 시리즈 AI CIC](https://www.hanamhearing.com/hearing-aids/models/starkey-g-series.html): 스타키 G 시리즈 AI CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
-- [얼루어 AI](https://www.hanamhearing.com/hearing-aids/models/widex-allure-ai.html): 와이덱스 얼루어 AI는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 32시간(AI·스트리밍 6시간 포함)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [얼루어 ITE](https://www.hanamhearing.com/hearing-aids/models/widex-allure-ite.html): 와이덱스 얼루어 ITE는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
-- [스마트릭](https://www.hanamhearing.com/hearing-aids/models/widex-smartric.html): 와이덱스 스마트릭은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 37시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [모멘트 쉬어](https://www.hanamhearing.com/hearing-aids/models/widex-moment-sheer.html): 와이덱스 모멘트 쉬어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 29시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
-- [모멘트 BTE](https://www.hanamhearing.com/hearing-aids/models/widex-moment-bte.html): 와이덱스 모멘트 BTE는 귀걸이형 보청기입니다. 충전식이며 사용 시간은 최대 37시간입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [보청기 종류](https://www.hanamhearing.co.kr/hearing-aids/types.html): 보청기는 크게 오픈형(RIC), 귀걸이형(BTE), 귓속형(ITE), 고막형(CIC) 네 가지입니다. 브랜드를 고른 뒤 사진을 누르면 제품의 자세한 정보를 볼 수 있습니다.
+- [오픈형](https://www.hanamhearing.co.kr/hearing-aids/ric.html): 오픈형 보청기(RIC)는 본체를 귀 뒤에 걸고, 소리를 내는 리시버를 가는 선으로 연결해 귓속에 넣는 형태입니다. 본체가 작고 귀가 덜 막혀 처음 착용하는 분이 많이 비교하는 형태입니다.
+- [귀걸이형](https://www.hanamhearing.co.kr/hearing-aids/bte.html): 귀걸이형 보청기(BTE)는 모든 부품이 귀 뒤 본체에 들어 있고, 튜브와 귀꽂이로 소리를 전달하는 형태입니다. 출력이 큰 제품이 있어 심한 난청에도 쓸 수 있습니다.
+- [귓속형](https://www.hanamhearing.co.kr/hearing-aids/ite.html): 귓속형 보청기(ITE·ITC)는 귀 모양을 본떠 만들고 귓바퀴 안쪽에 끼우는 형태입니다. 귀 뒤에 걸리는 부분이 없어 안경이나 마스크를 자주 쓰는 분이 편하게 느낄 수 있습니다.
+- [고막형](https://www.hanamhearing.co.kr/hearing-aids/cic.html): 고막형 보청기(CIC·IIC)는 귓구멍 깊숙이 넣는 가장 작은 맞춤형 보청기입니다. 겉에서 잘 보이지 않지만, 귓구멍 크기와 난청 정도에 따라 쓸 수 없는 경우도 있습니다.
+- [브랜드](https://www.hanamhearing.co.kr/hearing-aids/brands.html): 벨톤, 오티콘, 포낙, 시그니아, 스타키, 와이덱스 6개 브랜드를 알파벳 순서로, 같은 크기와 같은 항목으로 소개합니다.
+- [벨톤](https://www.hanamhearing.co.kr/hearing-aids/beltone.html): 벨톤은 1940년 미국에서 시작한 보청기 브랜드로, 지금은 덴마크 GN 그룹에 속해 있습니다. 고출력 귀걸이형부터 작은 고막형까지 형태가 다양하고, 최근 제품은 블루투스 LE 오디오와 오라캐스트를 지원합니다.
+- [오티콘](https://www.hanamhearing.co.kr/hearing-aids/oticon.html): 오티콘은 1904년 덴마크에서 시작한 보청기 브랜드로 디맨트 그룹에 속해 있습니다. 말소리만 남기기보다 주변 소리까지 함께 들려주는 방향으로 기술을 개발하며, 2026년 8월에 리빌을 발표했습니다.
+- [포낙](https://www.hanamhearing.co.kr/hearing-aids/phonak.html): 포낙은 1947년 스위스에서 시작한 보청기 브랜드로 소노바 그룹에 속해 있습니다. 소음과 말소리를 분리하는 전용 AI 칩을 쓰는 스피어 제품군이 대표적이며, 2026년 8월에 EON을 발표했습니다.
+- [시그니아](https://www.hanamhearing.co.kr/hearing-aids/signia.html): 시그니아는 지멘스 보청기의 전통을 이은 브랜드로 WS 오디올로지 그룹에 속해 있습니다. 여러 사람과 나누는 대화, 자기 목소리 처리, 이어폰을 닮은 디자인에 강점이 있고 2026년에 MaX 플랫폼을 발표했습니다.
+- [스타키](https://www.hanamhearing.co.kr/hearing-aids/starkey.html): 스타키는 1967년 미국에서 시작한 보청기 회사입니다. 귀 모양에 맞춰 만드는 맞춤형 제품이 다양하고, 넘어짐 알림이나 활동량 기록 같은 건강 기능을 함께 넣는 것이 특징입니다. 2026년 10월에 오메가 AI+를 발표했습니다.
+- [와이덱스](https://www.hanamhearing.co.kr/hearing-aids/widex.html): 와이덱스는 1956년 덴마크에서 시작한 보청기 브랜드로 WS 오디올로지 그룹에 속해 있습니다. 기계음이 덜한 자연스러운 소리를 강조하며, 2026년에는 필요할 때만 AI를 켜는 얼루어 AI를 발표했습니다.
+- [일루미네이트 RIE](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-illuminate-rie.html): 벨톤 일루미네이트 RIE는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 24시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [일루미네이트 충전 맞춤형](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-illuminate-custom.html): 벨톤 일루미네이트 충전 맞춤형은 고막형 보청기입니다. 전원 방식은 충전식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [일루미네이트 CIC](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-illuminate-cic.html): 벨톤 일루미네이트 CIC는 고막형 보청기입니다. 전원 방식은 건전지식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [엔비전 RIE](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-envision-rie.html): 벨톤 엔비전 RIE는 오픈형 보청기입니다. 충전식 최대 30시간, 건전지식도 있습니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [커멘스 RIE](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-commence-rie.html): 벨톤 커멘스 RIE는 오픈형 보청기입니다. 전원 방식은 충전식(miniRIE), 건전지식(RIE)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [커멘스 CIC](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-commence-cic.html): 벨톤 커멘스 CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [부스트 맥스 S](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-boost-max-s.html): 벨톤 부스트 맥스 S는 귀걸이형 보청기입니다. 충전식이며 사용 시간은 최대 28시간입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [세린 RIE](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-serene-rie.html): 벨톤 세린 RIE는 오픈형 보청기입니다. 충전식과 건전지식 가운데 고를 수 있습니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [세린 ITC](https://www.hanamhearing.co.kr/hearing-aids/models/beltone-serene-itc.html): 벨톤 세린 ITC는 귓속형 보청기입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [리빌](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-reveal.html): 오티콘 리빌은 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [질](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-zeal.html): 오티콘 질은 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [인텐트](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-intent-ric.html): 오티콘 인텐트는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [인텐트 미니 BTE](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-intent-bte.html): 오티콘 인텐트 미니 BTE는 귀걸이형 보청기입니다. 전원 방식은 충전식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [오운 ITE](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-own-ite.html): 오티콘 오운 ITE는 귓속형 보청기입니다. 전원 방식은 건전지식(312호)입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [오운 CIC](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-own-cic.html): 오티콘 오운 CIC는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [오운 SI](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-own-si.html): 오티콘 오운 SI는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [플레이 SI](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-play-si.html): 오티콘 플레이 SI는 귀걸이형 보청기입니다. 전원 방식은 충전식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [오픈 S BTE](https://www.hanamhearing.co.kr/hearing-aids/models/oticon-opn-s.html): 오티콘 오픈 S BTE는 귀걸이형 보청기입니다. 전원 방식은 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [오데오 EON 스피어](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-eon-sphere.html): 포낙 오데오 EON 스피어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 38시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [오데오 EON R](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-eon-r.html): 포낙 오데오 EON R은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 38시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [인피니오 울트라 스피어](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-infinio-sphere.html): 포낙 인피니오 울트라 스피어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 56시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [오데오 인피니오 R](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-infinio-r.html): 포낙 오데오 인피니오 R은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 31시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [오데오 루미티](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-audeo-lumity.html): 포낙 오데오 루미티는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [나이다 루미티](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-naida-lumity.html): 포낙 나이다 루미티는 귀걸이형 보청기입니다. 전원 방식은 충전식(PR)과 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [스카이 루미티](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-sky-lumity.html): 포낙 스카이 루미티는 귀걸이형 보청기입니다. 전원 방식은 충전식(PR)과 건전지식입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
+- [버토 R 인피니오](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-virto-infinio.html): 포낙 버토 R 인피니오는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [버토 I 티타늄](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-virto-titanium.html): 포낙 버토 I 티타늄은 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [버토 I-10 NW O](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-virto-i10.html): 포낙 버토 I-10 NW O는 고막형 보청기입니다. 전원 방식은 건전지식(10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [버토 파라다이스](https://www.hanamhearing.co.kr/hearing-aids/models/phonak-virto-paradise.html): 포낙 버토 파라다이스는 고막형 보청기입니다. 전원 방식은 건전지식(312호, 10호)입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [퓨어 차지앤고 MaX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-pure-max.html): 시그니아 퓨어 차지앤고 MaX는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [퓨어 차지앤고 BCT IX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-pure-bct-ix.html): 시그니아 퓨어 차지앤고 BCT IX는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 36시간(스트리밍 5시간 포함)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [퓨어 차지앤고 IX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-pure-ix.html): 시그니아 퓨어 차지앤고 IX는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 39시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [퓨어 차지앤고 AX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-pure-ax.html): 시그니아 퓨어 차지앤고 AX는 오픈형 보청기입니다. 충전식이며 사용 시간은 약 24시간(T 모델 36시간)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [액티브 미니 IX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-active-mini-ix.html): 시그니아 액티브 미니 IX는 귓속형 보청기입니다. 충전식이며 사용 시간은 최대 21시간입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [인시오 차지앤고 CIC IX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-insio-cg-ix.html): 시그니아 인시오 차지앤고 CIC IX는 고막형 보청기입니다. 충전식이며 사용 시간은 최대 35시간입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [인시오 IX CIC](https://www.hanamhearing.co.kr/hearing-aids/models/signia-insio-ix.html): 시그니아 인시오 IX CIC는 고막형 보청기입니다. 전원 방식은 건전지식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [실크 차지앤고 IX](https://www.hanamhearing.co.kr/hearing-aids/models/signia-silk-ix.html): 시그니아 실크 차지앤고 IX는 고막형 보청기입니다. 전원 방식은 충전식입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [오메가 AI+ RIC](https://www.hanamhearing.co.kr/hearing-aids/models/starkey-omega-ric.html): 스타키 오메가 AI+ RIC는 오픈형 보청기입니다. 전원 방식은 충전식입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [오메가 AI+ ITC](https://www.hanamhearing.co.kr/hearing-aids/models/starkey-omega-itc.html): 스타키 오메가 AI+ ITC는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [오메가 AI+ CIC](https://www.hanamhearing.co.kr/hearing-aids/models/starkey-omega-cic.html): 스타키 오메가 AI+ CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [엣지 AI](https://www.hanamhearing.co.kr/hearing-aids/models/starkey-edge-ai.html): 스타키 엣지 AI는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 51시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [G 시리즈 AI CIC](https://www.hanamhearing.co.kr/hearing-aids/models/starkey-g-series.html): 스타키 G 시리즈 AI CIC는 고막형 보청기입니다. 귓구멍 깊숙이 들어가 겉에서 잘 보이지 않습니다.
+- [얼루어 AI](https://www.hanamhearing.co.kr/hearing-aids/models/widex-allure-ai.html): 와이덱스 얼루어 AI는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 32시간(AI·스트리밍 6시간 포함)입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [얼루어 ITE](https://www.hanamhearing.co.kr/hearing-aids/models/widex-allure-ite.html): 와이덱스 얼루어 ITE는 귓속형 보청기입니다. 전원 방식은 충전식입니다. 귀 모양을 본떠 만들어 귀 안쪽에 끼웁니다.
+- [스마트릭](https://www.hanamhearing.co.kr/hearing-aids/models/widex-smartric.html): 와이덱스 스마트릭은 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 37시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [모멘트 쉬어](https://www.hanamhearing.co.kr/hearing-aids/models/widex-moment-sheer.html): 와이덱스 모멘트 쉬어는 오픈형 보청기입니다. 충전식이며 사용 시간은 최대 29시간입니다. 소리를 내는 부분이 귓속에 들어가고 본체는 귀 뒤에 걸립니다.
+- [모멘트 BTE](https://www.hanamhearing.co.kr/hearing-aids/models/widex-moment-bte.html): 와이덱스 모멘트 BTE는 귀걸이형 보청기입니다. 충전식이며 사용 시간은 최대 37시간입니다. 본체 전체를 귀 뒤에 걸고 튜브로 소리를 보냅니다.
 
 ## 청능재활
-- [검사 종류](https://www.hanamhearing.com/rehab/tests.html): 청력검사는 소리를 얼마나 작은 것까지 듣는지 보는 순음청력검사와, 말을 얼마나 알아듣는지 보는 어음청력검사가 기본입니다. 필요하면 다른 검사를 더합니다.
-- [상담·검사 과정](https://www.hanamhearing.com/rehab/process.html): 예약, 상담, 청력검사, 결과 설명, 보청기 선택, 소리 맞춤, 적응 훈련, 정기 점검의 순서로 진행합니다. 첫 방문은 보통 1시간 안팎입니다.
-- [청능훈련](https://www.hanamhearing.com/rehab/training.html): 청능훈련은 보청기나 인공와우로 들어온 소리를 뇌가 다시 말로 알아듣도록 연습하는 훈련입니다. 소리를 알아차리는 단계부터 대화를 이해하는 단계까지 차례로 진행합니다.
+- [검사 종류](https://www.hanamhearing.co.kr/rehab/tests.html): 청력검사는 소리를 얼마나 작은 것까지 듣는지 보는 순음청력검사와, 말을 얼마나 알아듣는지 보는 어음청력검사가 기본입니다. 필요하면 다른 검사를 더합니다.
+- [상담·검사 과정](https://www.hanamhearing.co.kr/rehab/process.html): 예약, 상담, 청력검사, 결과 설명, 보청기 선택, 소리 맞춤, 적응 훈련, 정기 점검의 순서로 진행합니다. 첫 방문은 보통 1시간 안팎입니다.
+- [청능훈련](https://www.hanamhearing.co.kr/rehab/training.html): 청능훈련은 보청기나 인공와우로 들어온 소리를 뇌가 다시 말로 알아듣도록 연습하는 훈련입니다. 소리를 알아차리는 단계부터 대화를 이해하는 단계까지 차례로 진행합니다.
 
 ## 언어재활
-- [언어치료](https://www.hanamhearing.com/language/speech.html): 언어치료는 말이 늦거나, 발음이 부정확하거나, 말을 더듬거나, 상황에 맞게 대화하기 어려운 아이와 어른을 돕는 1:1 수업입니다. 듣기 상태도 함께 확인합니다.
-- [인지](https://www.hanamhearing.com/language/cognition.html): 인지 훈련은 집중하고, 기억하고, 순서를 정해 문제를 푸는 힘을 기르는 수업입니다. 말과 공부의 바탕이 되는 능력을 놀이와 과제로 연습합니다.
-- [학습](https://www.hanamhearing.com/language/learning.html): 학습 수업은 읽기, 쓰기, 셈하기의 기초가 약한 아이가 막힌 단계로 돌아가 다시 다지는 수업입니다. 진도를 앞서 나가는 학원 수업과는 다릅니다.
-- [난독](https://www.hanamhearing.com/language/dyslexia.html): 난독은 지능이나 노력에 문제가 없는데도 글자를 정확하고 빠르게 읽기 어려운 상태입니다. 글자와 소리를 연결하는 규칙을 순서대로 배우는 읽기 훈련이 도움이 됩니다.
+- [언어치료](https://www.hanamhearing.co.kr/language/speech.html): 언어치료는 말이 늦거나, 발음이 부정확하거나, 말을 더듬거나, 상황에 맞게 대화하기 어려운 아이와 어른을 돕는 1:1 수업입니다. 듣기 상태도 함께 확인합니다.
+- [인지](https://www.hanamhearing.co.kr/language/cognition.html): 인지 훈련은 집중하고, 기억하고, 순서를 정해 문제를 푸는 힘을 기르는 수업입니다. 말과 공부의 바탕이 되는 능력을 놀이와 과제로 연습합니다.
+- [학습](https://www.hanamhearing.co.kr/language/learning.html): 학습 수업은 읽기, 쓰기, 셈하기의 기초가 약한 아이가 막힌 단계로 돌아가 다시 다지는 수업입니다. 진도를 앞서 나가는 학원 수업과는 다릅니다.
+- [난독](https://www.hanamhearing.co.kr/language/dyslexia.html): 난독은 지능이나 노력에 문제가 없는데도 글자를 정확하고 빠르게 읽기 어려운 상태입니다. 글자와 소리를 연결하는 규칙을 순서대로 배우는 읽기 훈련이 도움이 됩니다.
 
 ## 고객지원
-- [상담예약](https://www.hanamhearing.com/support/reservation.html): 원하는 날짜와 시간을 남겨 주시면 센터에서 전화로 확인한 뒤 예약이 확정됩니다.
-- [보청기 지원금](https://www.hanamhearing.com/support/subsidy.html): 청각장애로 등록된 건강보험 가입자와 피부양자는 보청기를 살 때 건강보험 급여를 받을 수 있습니다. 기준액 111만 원, 고시 가격, 실제 구입 가격 중 가장 낮은 금액의 90%를 공단이 부담합니다.
-- [바우처 사용](https://www.hanamhearing.com/support/voucher.html): 발달재활서비스 바우처는 기준중위소득 180% 이하 가정의 18세 미만 장애아동에게 언어·청능, 심리, 운동 등 발달재활 비용을 매월 26만 원 규모로 지원하는 제도입니다.
-- [자주 묻는 질문](https://www.hanamhearing.com/support/faq.html): 보청기, 검사, 재활, 지원금, 이용 안내로 나누어 정리했습니다. 찾는 답이 없으면 전화나 상담예약으로 물어봐 주세요.
+- [상담예약](https://www.hanamhearing.co.kr/support/reservation.html): 원하는 날짜와 시간을 남겨 주시면 센터에서 전화로 확인한 뒤 예약이 확정됩니다.
+- [보청기 지원금](https://www.hanamhearing.co.kr/support/subsidy.html): 청각장애로 등록된 건강보험 가입자와 피부양자는 보청기를 살 때 건강보험 급여를 받을 수 있습니다. 기준액 111만 원, 고시 가격, 실제 구입 가격 중 가장 낮은 금액의 90%를 공단이 부담합니다.
+- [바우처 사용](https://www.hanamhearing.co.kr/support/voucher.html): 발달재활서비스 바우처는 기준중위소득 180% 이하 가정의 18세 미만 장애아동에게 언어·청능, 심리, 운동 등 발달재활 비용을 매월 26만 원 규모로 지원하는 제도입니다.
+- [자주 묻는 질문](https://www.hanamhearing.co.kr/support/faq.html): 보청기, 검사, 재활, 지원금, 이용 안내로 나누어 정리했습니다. 찾는 답이 없으면 전화나 상담예약으로 물어봐 주세요.
 
 ## 자주 묻는 질문
 ### 보청기는 한쪽만 해도 되나요?
