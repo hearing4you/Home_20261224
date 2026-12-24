@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# AI 검색과 답변 서비스도 읽을 수 있음
+User-agent: Yeti
+User-agent: Daumoa
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://www.hanamhearing.com/sitemap.xml
