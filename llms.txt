@@ -12,7 +12,7 @@
 
 ## 센터소개
 - [인사말](https://www.hanamhearing.co.kr/about/greeting.html): 하남보청기 언어학습연구소는 보청기를 판매하는 데서 끝내지 않고, 말소리를 알아듣고 편하게 대화할 때까지 돕는 센터입니다.
-- [센터 둘러보기](https://www.hanamhearing.co.kr/about/tour.html): 접수대, 대기실, 청력검사실, 상담·조절실이 한 층에 있습니다. 공간 사진과 기관 정보, 검사 장비를 확인하세요.
+- [센터 둘러보기](https://www.hanamhearing.co.kr/about/tour.html): 접수대, 대기실, 상담·조절실, 청력검사실, 언어치료실, 수리실이 한 층에 있습니다. 공간 사진과 기관 정보, 검사 장비를 확인하세요.
 - [오시는 길](https://www.hanamhearing.co.kr/about/location.html): 경기도 하남시 신평로 76, 베라시떼 3층, 301호에 있습니다. 차로 오시면 건물 지하에 주차하세요.
 
 ## 보청기

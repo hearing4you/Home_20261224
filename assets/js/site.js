@@ -63,25 +63,23 @@ if (hero) new IntersectionObserver(([e]) => hero.classList.toggle('away', !e.isI
 if (hero && !calm) {
   const h1 = $('h1', hero), CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', C = [];
   h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim());
-  $$('mark', h1).forEach(m => { const s = m.textContent; m.textContent = ''; m.setAttribute('aria-hidden', 'true');
+  $$('.ln', h1).forEach(m => { const s = m.textContent; m.textContent = ''; m.setAttribute('aria-hidden', 'true');
     for (const ch of s) { const el = document.createElement('span'), n = ch.charCodeAt(0) - 0xAC00; el.className = 'ch off'; el.textContent = ch; m.append(el);
       C.push({el, m, ch, st: n >= 0 && n < 11172 ? [CHO[Math.floor(n / 588)], String.fromCharCode(0xAC00 + n - n % 28), ch].filter((x, i, a) => a.indexOf(x) === i) : [ch]}); } });
   const fix = () => C.forEach(c => { c.el.style.width = ''; c.el.textContent = c.ch; c.w = c.el.getBoundingClientRect().width; }), hold = () => C.forEach(c => c.el.style.width = c.w + 'px');
-  const mark = () => $$('mark', h1).forEach(m => { const on = C.filter(c => c.m === m && !c.el.classList.contains('off')), l = on.at(-1)?.el, all = m.offsetWidth, em = parseFloat(getComputedStyle(m).fontSize);
-    m.style.setProperty('--w', !l ? '0%' : on.length === m.children.length ? '100%' : (l.offsetLeft + l.offsetWidth + em * .14) / (all + em * .32) * 100 + '%'); });
   const cur = (i, zero) => C.forEach((c, k) => { c.el.classList.toggle('cur', k === i); c.el.classList.toggle('zero', k === i && !!zero); });
   let i = 0, s = 0, back = false, tid;
-  const full = () => { C.forEach(c => { c.el.textContent = c.ch; c.el.classList.remove('off'); }); cur(-1); mark(); };
+  const full = () => { C.forEach(c => { c.el.textContent = c.ch; c.el.classList.remove('off'); }); cur(-1); };
   const tick = () => { let d;
     if (hero.classList.contains('still')) { full(); i = C.length; s = 0; back = false; return void (tid = setTimeout(tick, 400)); }
     if (hero.classList.contains('away') || document.hidden) return void (tid = setTimeout(tick, 400));
-    if (!back && i < C.length) { const c = C[i]; c.el.classList.remove('off'); c.el.textContent = c.st[s]; cur(i); mark(); d = 85; if (++s >= c.st.length) { s = 0; i++; d = c.ch === ' ' ? 60 : 125; if (i < C.length && C[i].m !== c.m) d = 420; if (i === C.length) { back = true; d = 9000; } } }
-    else if (back && i > 0) { i--; C[i].el.classList.add('off'); i ? cur(i - 1) : cur(0, true); mark(); d = 45; if (!i) { back = false; d = 500; } }
-    else { back = true; d = 9000; }
+    if (!back && i < C.length) { const c = C[i]; c.el.classList.remove('off'); c.el.textContent = c.st[s]; cur(i); d = 85; if (++s >= c.st.length) { s = 0; i++; d = c.ch === ' ' ? 60 : 125; if (i < C.length && C[i].m !== c.m) d = 420; if (i === C.length) { back = true; d = 5000; } } }
+    else if (back && i > 0) { i--; C[i].el.classList.add('off'); i ? cur(i - 1) : cur(0, true); d = 45; if (!i) { back = false; d = 500; } }
+    else { back = true; d = 5000; }
     tid = setTimeout(tick, d); };
-  const begin = () => { fix(); hold(); cur(0, true); mark(); tid = setTimeout(tick, 350); };
-  mark(); document.fonts?.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(begin) : begin();
-  addEventListener('resize', () => { const t = C.map(c => c.el.textContent); fix(); hold(); C.forEach((c, k) => c.el.textContent = t[k]); mark(); });
+  const begin = () => { fix(); hold(); cur(0, true); tid = setTimeout(tick, 350); };
+  document.fonts?.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(begin) : begin();
+  addEventListener('resize', () => { const t = C.map(c => c.el.textContent); fix(); hold(); C.forEach((c, k) => c.el.textContent = t[k]); });
 }
 // 첫 페이지: 스크롤하면 흐릿하던 내용이 또렷해진다
 if (hero && !calm && 'IntersectionObserver' in window) {
