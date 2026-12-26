@@ -82,10 +82,18 @@ if (hero && !calm) {
   addEventListener('resize', () => { const t = C.map(c => c.el.textContent); fix(); hold(); C.forEach((c, k) => c.el.textContent = t[k]); });
 }
 // 첫 페이지: 스크롤하면 흐릿하던 내용이 또렷해진다
-if (hero && !calm && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && e.boundingClientRect.top > 0) return; io.unobserve(e.target); e.target.classList.add('in');
-    setTimeout(() => e.target.classList.remove('blur', 'in'), 1500); }), {rootMargin: '0px 0px -9% 0px'});
-  $$('main>.s').forEach(s => $$('h2,.paths>a,.place figure,.place p,.place li,.brands>li,.qa,.visit .facts>div,.visit img,.more', s).filter(x => !x.parentElement.closest('.blur')).forEach(x => { x.classList.add('blur'); const g = [...x.parentElement.children].indexOf(x); x.style.setProperty('--i', x.matches('.paths>a,.brands>li,.place li') ? g % 6 : 0); io.observe(x); }));
+if (!calm && 'IntersectionObserver' in window) {
+  // 화면 밖으로 완전히 나가면 다시 흐리게 준비하고, 위에서든 아래에서든 들어오면 또렷해진다. 끝나면 흔적을 남기지 않아 원래 효과(마우스 올림 등)가 그대로 산다
+  const tm = new WeakMap(), away = new IntersectionObserver(es => es.forEach(({target: t, isIntersecting: on, boundingClientRect: r}) => {
+    if (on || !r.height) return; clearTimeout(tm.get(t)); t.classList.remove('in'); t.classList.add('blur'); t.style.setProperty('--y', r.top < 0 ? '-20px' : '20px'); }));
+  const near = new IntersectionObserver(es => es.forEach(({target: t, isIntersecting: on}) => {
+    if (!on || !t.classList.contains('blur') || t.classList.contains('in')) return; t.classList.add('in'); tm.set(t, setTimeout(() => t.classList.remove('blur', 'in'), 1400)); }), {rootMargin: '-4% 0px -4% 0px'});
+  const put = (t, i = 0) => { t.style.setProperty('--i', i); away.observe(t); near.observe(t); };
+  // 세부페이지: 화면보다 긴 덩어리는 알맞은 크기가 될 때까지 나눈다
+  const split = (t, i = 0) => { if (t.matches('dialog,script,[hidden]') || !t.offsetHeight) return; const k = [...t.children];
+    if (t.offsetHeight > innerHeight * .55 && k.length && t.matches('div,ul,ol,dl,section,article,li')) k.forEach((c, n) => split(c, k.slice(0, n).filter(b => Math.abs(b.offsetTop - c.offsetTop) < 8).length)); else put(t, Math.min(i, 5)); };
+  if (hero) $$('main>.s').forEach(s => $$('h2,.paths>a,.place figure,.place p,.place li,.brands>li,.qa,.visit .facts>div,.visit img,.more', s).filter((x, _, a) => !a.some(y => y !== x && y.contains(x))).forEach(x => put(x, x.matches('.paths>a,.brands>li,.place li') ? [...x.parentElement.children].indexOf(x) % 6 : 0)));
+  else $$('main>.s>.wrap,main>.cta>.wrap').forEach(w => [...w.children].forEach(c => split(c)));
 }
 // 첫 화면: 제품이 커졌다 작아지며 바뀜
 const st = $('.stage');
