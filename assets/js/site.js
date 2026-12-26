@@ -144,9 +144,12 @@ if (f) {
   const slots = v => { const r = [], end = day(v) === 6 ? 14 * 60 : 17 * 60, n = new Date(), cur = v === iso(n) ? n.getHours() * 60 + n.getMinutes() + 30 : 0; for (let m = 570; m <= end; m += 30) if (m > cur) r.push(pad(Math.floor(m / 60)) + ':' + pad(m % 60)); return r; };
   const rule = { name: v => v.trim() ? '' : '성함을 적어 주세요.', phone: v => /^0\d{8,10}$/.test(v.replace(/\D/g, '')) ? '' : '전화번호를 다시 확인해 주세요. 예: 010-1234-5678',
     date: v => !v ? '희망 날짜를 골라 주세요.' : v < E.date.min ? '오늘 이후 날짜를 골라 주세요.' : v > E.date.max ? '3개월 안의 날짜를 골라 주세요.' : day(v) === 0 ? '일요일은 쉽니다. 다른 날짜를 골라 주세요.' : off.includes(v.slice(5)) || holi.includes(v) ? '공휴일은 쉽니다. 다른 날짜를 골라 주세요.' : !slots(v).length ? '오늘 상담 시간이 끝났습니다. 다른 날짜를 골라 주세요.' : '',
-    time: v => v ? '' : '희망 시간을 골라 주세요.', agree: () => E.agree.checked ? '' : '동의하셔야 온라인으로 신청할 수 있습니다.' };
+    time: v => v ? '' : '희망 시간을 골라 주세요.', agree: () => E.agree.checked ? '' : '동의하셔야 온라인으로 신청할 수 있습니다.',
+    health: () => E.health.checked || !(E.memo.value.trim() || $$('[name=topic]:checked', f).length) ? '' : '상담 내용이나 남기실 말씀을 적으셨다면 이 항목에도 동의해 주세요. 원하지 않으시면 적으신 내용을 지워 주세요.',
+    adult: () => E.adult.checked ? '' : '만 14세 미만이면 보호자가 신청해 주세요.' };
   const check = k => { const m = rule[k](E[k].value), p = $('#' + k + '-e'); p.textContent = m; m ? (E[k].setAttribute('aria-invalid', 'true'), E[k].setAttribute('aria-describedby', p.id)) : (E[k].removeAttribute('aria-invalid'), k === 'phone' ? E[k].setAttribute('aria-describedby', 'phone-h') : E[k].removeAttribute('aria-describedby')); return !m; };
   for (const k in rule) { E[k].addEventListener('blur', () => E[k].value && check(k)); E[k].addEventListener('input', () => E[k].hasAttribute('aria-invalid') && check(k)); }
+  f.addEventListener('input', () => E.health.hasAttribute('aria-invalid') && check('health'));
   E.phone.addEventListener('input', () => { const d = E.phone.value.replace(/\D/g, '').slice(0, 11); if (E.phone.selectionStart < E.phone.value.length) return; E.phone.value = d.startsWith('02') ? d.replace(/^(02)(\d{3,4})(\d{4})$/, '$1-$2-$3') : d.length > 10 ? d.replace(/(\d{3})(\d{4})(\d+)/, '$1-$2-$3') : d.length > 6 ? d.replace(/(\d{3})(\d{3})(\d+)/, '$1-$2-$3') : d.length > 3 ? d.replace(/(\d{3})(\d+)/, '$1-$2') : d; });
   E.date.addEventListener('change', () => { const ok = check('date'); E.time.innerHTML = `<option value="">${ok ? '시간을 고르세요' : '날짜를 먼저 고르세요'}</option>` + (ok ? slots(E.date.value).map(s => `<option>${s}</option>`).join('') : ''); });
   const say = (bad, h, html) => { out.className = 'result' + (bad ? ' bad' : ''); out.innerHTML = `<h3>${h}</h3>${html}`; out.hidden = false; out.focus(); };
@@ -159,9 +162,9 @@ if (f) {
       $('pre', out).textContent = text; $('button', out).onclick = async ev => { try { await navigator.clipboard.writeText(text); ev.target.textContent = '복사했습니다'; } catch { getSelection().selectAllChildren($('pre', out)); ev.target.textContent = '선택된 글을 복사해 주세요'; } };
       location.href = `mailto:${f.dataset.mail}?subject=${encodeURIComponent('[상담예약] ' + E.name.value + ' ' + E.date.value + ' ' + E.time.value)}&body=${encodeURIComponent(text)}`; return; }
     btn.disabled = true; btn.textContent = '보내는 중입니다'; out.hidden = true;
-    try { const ab = new AbortController(), t = setTimeout(() => ab.abort(), 20000), r = await fetch(f.dataset.endpoint, {method: 'POST', body: data, signal: ab.signal}); clearTimeout(t); const j = await r.json(); if (!j.ok) throw 0;
+    try { const ab = new AbortController(), t = setTimeout(() => ab.abort(), 20000), r = await fetch(f.dataset.endpoint, {method: 'POST', body: data, signal: ab.signal}); clearTimeout(t); const j = await r.json(); if (!j.ok) throw j.error;
       f.reset(); E.time.innerHTML = '<option value="">날짜를 먼저 고르세요</option>'; say(false, '상담 신청을 받았습니다', '<p>센터에서 전화로 확인해 드리면 예약이 확정됩니다.</p>'); }
-    catch { say(true, '신청이 접수되었는지 확인하지 못했습니다', '<p>적으신 내용은 그대로 남아 있습니다. 잠시 뒤 다시 누르시거나 031-793-0766으로 전화해 주세요.</p>'); }
+    catch (er) { er === 'limit' ? say(true, '오늘은 온라인 신청을 더 받을 수 없습니다', '<p>031-793-0766으로 전화해 주시면 바로 예약을 도와드리겠습니다.</p>') : say(true, '신청이 접수되었는지 확인하지 못했습니다', '<p>적으신 내용은 그대로 남아 있습니다. 잠시 뒤 다시 누르시거나 031-793-0766으로 전화해 주세요.</p>'); }
     btn.disabled = false; btn.textContent = '상담 신청하기'; });
 }
 })();
