@@ -27,12 +27,13 @@ if (!mobile) {
   document.addEventListener('pointerdown', hideTip);
 }
 
-// 유리 메뉴의 서브메뉴: Esc로 닫기
-$$('.di').forEach(d => {
-  d.addEventListener('pointerenter', () => d.classList.remove('shut'));
-  d.addEventListener('focusout', e => { if (!d.contains(e.relatedTarget)) d.classList.remove('shut'); });
-});
-addEventListener('keydown', e => { if (e.key !== 'Escape') return; $$('.di').forEach(d => { if (d.contains(document.activeElement)) $('a', d).focus(); if (d.matches(':hover, :focus-within')) d.classList.add('shut'); }); });
+// 사이드 메뉴의 서브메뉴: 누르면 옆으로 밀려 나온다
+const subs = $$('.dock [data-sub]'), setSub = (b, on) => { b.setAttribute('aria-expanded', on); b.parentElement.classList.toggle('open', on); };
+subs.forEach(b => b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; subs.forEach(x => setSub(x, x === b && on)); });
+document.addEventListener('pointerdown', e => { if (!e.target.closest('.di')) subs.forEach(b => setSub(b, false)); });
+document.addEventListener('focusin', e => subs.forEach(b => b.parentElement.contains(e.target) || setSub(b, false)));
+addEventListener('keydown', e => { if (e.key === 'Escape') subs.forEach(b => { if (b.getAttribute('aria-expanded') === 'true') { if (b.parentElement.contains(document.activeElement)) b.focus(); setSub(b, false); } }); });
+$$('.drawer [data-sub]').forEach(b => b.onclick = () => b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'));
 
 // 창 열고 닫기
 $$('[data-open-menu]').forEach(b => b.onclick = () => $('#drawer').showModal());
@@ -58,6 +59,36 @@ let tk; const later = () => { if (!tk) tk = requestAnimationFrame(() => { tk = 0
 // 첫 화면이 보이지 않을 때는 배경과 음파의 움직임을 쉰다
 const hero = $('.hero');
 if (hero) new IntersectionObserver(([e]) => hero.classList.toggle('away', !e.isIntersecting)).observe(hero);
+// 첫 화면 제목: 자음, 모음 순서로 한 글자씩 치고 잠시 뒤 지웠다가 다시 친다
+if (hero && !calm) {
+  const h1 = $('h1', hero), CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', C = [];
+  h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim());
+  $$('mark', h1).forEach(m => { const s = m.textContent; m.textContent = ''; m.setAttribute('aria-hidden', 'true');
+    for (const ch of s) { const el = document.createElement('span'), n = ch.charCodeAt(0) - 0xAC00; el.className = 'ch off'; el.textContent = ch; m.append(el);
+      C.push({el, m, ch, st: n >= 0 && n < 11172 ? [CHO[Math.floor(n / 588)], String.fromCharCode(0xAC00 + n - n % 28), ch].filter((x, i, a) => a.indexOf(x) === i) : [ch]}); } });
+  const fix = () => C.forEach(c => { c.el.style.width = ''; c.el.textContent = c.ch; c.w = c.el.getBoundingClientRect().width; }), hold = () => C.forEach(c => c.el.style.width = c.w + 'px');
+  const mark = () => $$('mark', h1).forEach(m => { const on = C.filter(c => c.m === m && !c.el.classList.contains('off')), l = on.at(-1)?.el, all = m.offsetWidth, em = parseFloat(getComputedStyle(m).fontSize);
+    m.style.setProperty('--w', !l ? '0%' : on.length === m.children.length ? '100%' : (l.offsetLeft + l.offsetWidth + em * .14) / (all + em * .32) * 100 + '%'); });
+  const cur = (i, zero) => C.forEach((c, k) => { c.el.classList.toggle('cur', k === i); c.el.classList.toggle('zero', k === i && !!zero); });
+  let i = 0, s = 0, back = false, tid;
+  const full = () => { C.forEach(c => { c.el.textContent = c.ch; c.el.classList.remove('off'); }); cur(-1); mark(); };
+  const tick = () => { let d;
+    if (hero.classList.contains('still')) { full(); i = C.length; s = 0; back = false; return void (tid = setTimeout(tick, 400)); }
+    if (hero.classList.contains('away') || document.hidden) return void (tid = setTimeout(tick, 400));
+    if (!back && i < C.length) { const c = C[i]; c.el.classList.remove('off'); c.el.textContent = c.st[s]; cur(i); mark(); d = 85; if (++s >= c.st.length) { s = 0; i++; d = c.ch === ' ' ? 60 : 125; if (i < C.length && C[i].m !== c.m) d = 420; if (i === C.length) { back = true; d = 9000; } } }
+    else if (back && i > 0) { i--; C[i].el.classList.add('off'); i ? cur(i - 1) : cur(0, true); mark(); d = 45; if (!i) { back = false; d = 500; } }
+    else { back = true; d = 9000; }
+    tid = setTimeout(tick, d); };
+  const begin = () => { fix(); hold(); cur(0, true); mark(); tid = setTimeout(tick, 350); };
+  mark(); document.fonts?.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(begin) : begin();
+  addEventListener('resize', () => { const t = C.map(c => c.el.textContent); fix(); hold(); C.forEach((c, k) => c.el.textContent = t[k]); mark(); });
+}
+// 첫 페이지: 스크롤하면 흐릿하던 내용이 또렷해진다
+if (hero && !calm && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && e.boundingClientRect.top > 0) return; io.unobserve(e.target); e.target.classList.add('in');
+    setTimeout(() => e.target.classList.remove('blur', 'in'), 1500); }), {rootMargin: '0px 0px -9% 0px'});
+  $$('main>.s').forEach(s => $$('h2,.paths>a,.place figure,.place p,.place li,.brands>li,.qa,.visit .facts>div,.visit img,.more', s).filter(x => !x.parentElement.closest('.blur')).forEach(x => { x.classList.add('blur'); const g = [...x.parentElement.children].indexOf(x); x.style.setProperty('--i', x.matches('.paths>a,.brands>li,.place li') ? g % 6 : 0); io.observe(x); }));
+}
 // 첫 화면: 제품이 커졌다 작아지며 바뀜
 const st = $('.stage');
 if (st) {
