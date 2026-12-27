@@ -10,13 +10,12 @@ if (!mobile) $$('[data-tel]').forEach(a => { a.removeAttribute('href'); a.datase
 // 툴팁
 const tip = document.body.appendChild(Object.assign(document.createElement('div'), {className: 'tip', id: 'tip'})); tip.setAttribute('role', 'tooltip');
 let tipFor, tt;
-const showTip = el => { clearTimeout(tt); if (el.closest('.di')) return;   // 서브메뉴에 설명이 함께 보임
+const showTip = el => { clearTimeout(tt); if (el.closest('.di') || el.matches('.gnb .has-sub>a')) return;   // 서브메뉴에 설명이 함께 보임
   tipFor?.removeAttribute('aria-describedby'); tipFor = el; tip.textContent = el.dataset.tip; el.setAttribute('aria-describedby', 'tip');
   (el.closest('dialog[open]') || document.body).append(tip);
   const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight; let x, y;
   if (el.closest('.dock')) { x = r.left - w - 16; y = r.top + (r.height - h) / 2; }
   else if (el.closest('.has-sub ul')) { x = r.right + 12; y = r.top + (r.height - h) / 2; if (x + w > innerWidth - 8) x = r.left - w - 12; }
-  else if (el.closest('.gnb')) { x = r.left + (r.width - w) / 2; y = r.top - 4; }
   else { x = r.left + Math.min(r.width, 420) / 2 - w / 2; y = r.top - h - 9; if (y < 86) y = Math.min(r.bottom + 9, innerHeight - h - 8); }
   tip.style.left = Math.max(8, Math.min(x, innerWidth - w - 8)) + 'px'; tip.style.top = Math.max(4, y) + 'px'; tip.classList.add('show'); };
 const hideTip = () => { clearTimeout(tt); tip.classList.remove('show'); tipFor?.removeAttribute('aria-describedby'); tipFor = null; };
