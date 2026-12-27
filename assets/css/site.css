@@ -248,3 +248,5 @@ main>.s:first-of-type>.wrap{animation:reveal .85s cubic-bezier(.25,.6,.3,1) back
 .inst{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,80px)}.inst li{border-top:2px solid var(--ink);padding-top:18px}.inst h3{font-size:1.35rem;margin-bottom:.4rem}.inst p{margin:0}
 .devs>li{display:grid;grid-template-columns:.82fr 1fr;gap:clamp(24px,5vw,60px);align-items:center;padding:36px 0;border-top:1px solid var(--line)}.devs>li:first-child{border-top:2px solid var(--ink)}.shot{border:1px solid var(--line);border-radius:var(--rp);overflow:hidden;background:#fff}.shot img{width:100%}.devs h3{font-size:1.4rem}.devs .facts{margin-bottom:.6rem}.devs .more .i{width:1em;height:1em}
 @media (max-width:767px){.inst,.devs>li{grid-template-columns:minmax(0,1fr)}.devs>li{padding:28px 0}}
+
+.cta .row{flex-wrap:wrap}.cta .btn{white-space:nowrap}
