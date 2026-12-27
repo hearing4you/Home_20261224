@@ -39,9 +39,11 @@ button{cursor:pointer}
 .gnb .has-sub{position:relative}
 .gnb .has-sub>a{display:flex;align-items:center;height:78px;padding:0 18px;font-weight:600;color:var(--ink);text-decoration:none;border-block:3px solid transparent;transition:border-color .18s}
 .gnb .has-sub:hover>a,.gnb .on>a{border-bottom-color:var(--navy)}
-.gnb .has-sub ul{position:absolute;top:77px;left:50%;translate:-50% 0;min-width:176px;background:#fff;border:1px solid var(--line);border-radius:0 0 var(--r) var(--r);padding:8px;visibility:hidden;opacity:0;transition:opacity .16s,visibility .16s;box-shadow:0 14px 28px rgb(15 14 71/.1)}
-.gnb .has-sub:last-child ul{left:auto;right:0;translate:none}
-.gnb .has-sub:hover ul,.gnb .has-sub:focus-within ul{visibility:visible;opacity:1}
+.gnb .has-sub ul{position:absolute;top:77px;left:50%;translate:-50% -100%;min-width:176px;background:#fff;border:1px solid var(--line);border-radius:0 0 var(--r) var(--r);padding:8px;visibility:hidden;clip-path:inset(100% -40px -50px);transition:translate .22s ease-in,clip-path .22s ease-in,visibility 0s .22s;box-shadow:0 14px 28px rgb(15 14 71/.1)}   /* 헤더 아래에서 미끄러져 내려온다 */
+.gnb .has-sub:last-child ul{left:auto;right:0;translate:0 -100%}
+.gnb .has-sub:is(:hover,:focus-within,.open):not(.shut) ul{visibility:visible;translate:-50% 0;clip-path:inset(0 -40px -50px);z-index:1;transition:translate .42s var(--ease),clip-path .42s var(--ease),visibility 0s}
+.gnb .has-sub:last-child:is(:hover,:focus-within,.open):not(.shut) ul{translate:0 0}
+.top:has(.has-sub:is(:hover,:focus-within,.open):not(.shut)){z-index:41}   /* 펼친 동안에는 빠른 메뉴보다 위에 */
 .gnb .has-sub ul a{display:block;padding:9px 14px;border-radius:6px;text-decoration:none;color:var(--text);white-space:nowrap}
 .gnb .has-sub ul a:hover,.gnb ul [aria-current]{background:var(--pale);color:var(--ink);font-weight:600}
 .burger{display:none}

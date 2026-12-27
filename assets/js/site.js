@@ -33,6 +33,16 @@ subs.forEach(b => b.onclick = () => { const on = b.getAttribute('aria-expanded')
 document.addEventListener('pointerdown', e => { if (!e.target.closest('.di')) subs.forEach(b => setSub(b, false)); });
 document.addEventListener('focusin', e => subs.forEach(b => b.parentElement.contains(e.target) || setSub(b, false)));
 addEventListener('keydown', e => { if (e.key === 'Escape') subs.forEach(b => { if (b.getAttribute('aria-expanded') === 'true') { if (b.parentElement.contains(document.activeElement)) b.focus(); setSub(b, false); } }); });
+// 상단 메뉴: 터치 화면에서는 한 번 누르면 서브메뉴가 펼쳐지고, 한 번 더 누르면 이동한다. Esc로 닫는다
+const tops = $$('.gnb .has-sub'); let touch = false;
+tops.forEach(li => {
+  const a = li.firstElementChild; a.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });
+  a.addEventListener('click', e => { if (touch && !li.classList.contains('open')) { e.preventDefault(); tops.forEach(x => { x.classList.toggle('open', x === li); x.classList.remove('shut'); }); } touch = false; });
+  li.addEventListener('pointerenter', () => li.classList.remove('shut'));
+  li.addEventListener('focusout', e => { if (!li.contains(e.relatedTarget)) li.classList.remove('shut'); });
+});
+document.addEventListener('pointerdown', e => { if (!e.target.closest('.has-sub')) tops.forEach(x => x.classList.remove('open')); });
+addEventListener('keydown', e => { if (e.key === 'Escape') tops.forEach(x => { if (x.matches(':hover,:focus-within,.open')) { x.classList.remove('open'); x.classList.add('shut'); if (x.contains(document.activeElement)) x.firstElementChild.focus(); } }); });
 $$('.drawer [data-sub]').forEach(b => b.onclick = () => b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'));
 
 // 창 열고 닫기
