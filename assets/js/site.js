@@ -133,7 +133,7 @@ $$('#exs button').forEach(b => b.onclick = () => { $$('#exs button').forEach(x =
 // 주소의 #항목 열기
 const hit = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (hit?.tagName === 'DETAILS') hit.open = true;
 
-// 상담예약
+// 상담 예약
 const f = $('#rsv');
 if (f) {
   const E = f.elements, out = $('#result'), btn = $('[type=submit]', f), pad = n => String(n).padStart(2, '0'), iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -160,7 +160,7 @@ if (f) {
     if (!f.dataset.endpoint) { // 구글 시트 연결 전: 메일로 보내기
       say(false, '메일 창에서 보내기를 눌러 주세요', `<p>아직 접수되지 않았습니다. 열린 메일을 보내셔야 신청이 끝납니다.</p><p>메일 창이 열리지 않으면 아래 내용을 복사해 <b>${f.dataset.mail}</b>로 보내거나 031-793-0766으로 전화해 주세요.</p><pre></pre><button type="button" class="btn ghost">내용 복사하기</button>`);
       $('pre', out).textContent = text; $('button', out).onclick = async ev => { try { await navigator.clipboard.writeText(text); ev.target.textContent = '복사했습니다'; } catch { getSelection().selectAllChildren($('pre', out)); ev.target.textContent = '선택된 글을 복사해 주세요'; } };
-      location.href = `mailto:${f.dataset.mail}?subject=${encodeURIComponent('[상담예약] ' + E.name.value + ' ' + E.date.value + ' ' + E.time.value)}&body=${encodeURIComponent(text)}`; return; }
+      location.href = `mailto:${f.dataset.mail}?subject=${encodeURIComponent('[상담 예약] ' + E.name.value + ' ' + E.date.value + ' ' + E.time.value)}&body=${encodeURIComponent(text)}`; return; }
     btn.disabled = true; btn.textContent = '보내는 중입니다'; out.hidden = true;
     try { const ab = new AbortController(), t = setTimeout(() => ab.abort(), 20000), r = await fetch(f.dataset.endpoint, {method: 'POST', body: data, signal: ab.signal}); clearTimeout(t); const j = await r.json(); if (!j.ok) throw j.error;
       f.reset(); E.time.innerHTML = '<option value="">날짜를 먼저 고르세요</option>'; say(false, '상담 신청을 받았습니다', '<p>센터에서 전화로 확인해 드리면 예약이 확정됩니다.</p>'); }
