@@ -101,11 +101,12 @@ dialog{border:0;padding:0;color:inherit}dialog::backdrop{background:rgb(15 14 71
 .flow svg:nth-child(2){opacity:.17;animation-duration:38s}.flow svg:nth-child(3){stroke:#8686ac;opacity:.4;animation-duration:19s}
 @keyframes flow{from{transform:translate3d(-50%,0,0)}to{transform:none}}
 .still .flow svg,.away .flow svg,.still #mesh i,.away #mesh i,.away .waves svg,.away .slide{animation-play-state:paused!important}
-.waves{position:absolute;inset:11%}.waves svg{position:absolute;inset:-52%;width:204%;height:204%;fill:none;stroke:#fff;opacity:0;will-change:transform,opacity;animation:wave 6s linear infinite;animation-delay:calc(var(--d)*-1.2s)}
+.waves{position:absolute;inset:11%;pointer-events:none}.waves svg{position:absolute;inset:-52%;width:204%;height:204%;fill:none;stroke:#fff;opacity:0;will-change:transform,opacity;animation:wave 6s linear infinite;animation-delay:calc(var(--d)*-1.2s)}
 .waves path{stroke-width:.46}
 @keyframes wave{0%{transform:scale(.36);opacity:0}8%{opacity:.75}100%{transform:scale(1) rotate(14deg);opacity:0}}
 .paused .waves svg{animation-play-state:paused}
 .hero-in{position:relative;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:24px;min-height:min(680px,calc(100dvh - 78px));padding:48px 0}
+.hero-t{position:relative;z-index:1}   /* 물결 무늬가 버튼을 덮지 않게 */
 .hero h1{color:#fff;font-size:clamp(2.6rem,5.3vw,4.2rem);font-weight:700;line-height:1.32;margin:0 0 .5em}
 /* 타이프라이터: 한 글자씩 친다 */
 .ch{position:relative;display:inline-block;white-space:pre}.ch.off{visibility:hidden}
@@ -255,3 +256,6 @@ main>.s:first-of-type>.wrap{animation:reveal .85s cubic-bezier(.25,.6,.3,1) back
 
 .cta .row{flex-wrap:wrap}.cta .btn{white-space:nowrap}
 .hero .answer{text-wrap:balance}
+/* 사진을 불러오지 못해도 칸이 벌어지지 않게 */
+.brands>li,.prods>li,.minis>li,.oth>a,.typ>div,.place>*,.visit>*,.devs>li>*{min-width:0}
+.brands .ptile,.minis .tile,.oth a,.tile{overflow:hidden}
